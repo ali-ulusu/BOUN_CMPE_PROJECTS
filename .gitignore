@@ -1,0 +1,18 @@
+# OS and editor metadata
+.DS_Store
+__MACOSX/
+._*
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# Local secrets and machine-specific files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Original assignment handouts (not included)
+[Dd]escription.pdf

@@ -1,0 +1,6 @@
+# Generated Java bytecode and build directories
+*.class
+out/
+build/
+target/
+.gradle/

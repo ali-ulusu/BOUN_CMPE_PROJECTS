@@ -1,0 +1,3 @@
+# Serialized compiler intermediates and local runs
+/objs/
+/run-output/

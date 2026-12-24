@@ -1,0 +1,6 @@
+# Qt / CMake local files and generated application
+/build/
+/flappybird
+*.app/
+CMakeLists.txt.user*
+.qtcreator/

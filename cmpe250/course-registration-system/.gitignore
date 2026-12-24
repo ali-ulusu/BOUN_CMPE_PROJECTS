@@ -1,0 +1,3 @@
+# Locally produced output; keep selected original test fixtures
+/run-output/
+/p*_actual.txt

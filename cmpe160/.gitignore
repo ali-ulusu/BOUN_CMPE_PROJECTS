@@ -1,0 +1,6 @@
+# Java and IDE-generated outputs
+*.class
+out/
+build/
+target/
+.gradle/

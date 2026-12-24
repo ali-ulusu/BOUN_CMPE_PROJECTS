@@ -1,0 +1,5 @@
+# Locally produced images; keep original input and reference PGM fixtures
+/run-output/
+/result.pgm
+/*MY.pgm
+/animals_misalign111.pgm

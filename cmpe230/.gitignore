@@ -1,0 +1,15 @@
+# Shared systems programming build artifacts
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.exe
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+CMakeLists.txt.user*
+__pycache__/
+*.py[cod]
+.qtcreator/
